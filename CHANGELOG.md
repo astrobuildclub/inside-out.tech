@@ -7,7 +7,11 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+### Opgelost
+- `package-lock.json` liep niet gelijk met `package.json` (`@netlify/blobs` en meer ontbraken), waardoor `npm ci` faalde. Opnieuw opgebouwd met Node 22
+
 ### Toegevoegd
+- Tabblad **Handleiding** in de Studio (`/admin/handleiding`): de Inside Out-handleiding (`docs/handleiding.md`) met daaronder de algemene uitleg uit `_standards` (SANITY.md §7)
 - `staging`-branch als branch deploy op Netlify; werkwijze in README en AGENTS.md: feature-PR's gaan naar `staging`, daarna `staging` → `main`.
 - Paginatransities met Interlude (laag 3b uit `_standards/TRANSITIONS.md`, commit `3f1a9ce`): `columns` in `--lemon`, `gsap` als dependency. Uit in Visual Editing.
 - `PRODUCT.md`: productcontext (doelgroepen, positionering, bewijs, merkafspraken) voor design-werk met Impeccable.

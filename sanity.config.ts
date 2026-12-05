@@ -7,6 +7,10 @@ import { MenuIcon } from "@sanity/icons/Menu";
 import { OlistIcon } from "@sanity/icons/Olist";
 import { schemaTypes, singletonTypes } from "./schema";
 import { resolve } from "./src/lib/sanity/resolve";
+// Tabblad Handleiding (_standards/SANITY.md §7): eerst de Inside Out-tekst, dan de algemene uitleg.
+import { handleiding } from "./src/lib/sanity/handleiding/handleiding";
+import algemeen from "./src/lib/sanity/handleiding/algemeen.md?raw";
+import site from "./docs/handleiding.md?raw";
 
 const projectId = import.meta.env.PUBLIC_SANITY_PROJECT_ID;
 const dataset = import.meta.env.PUBLIC_SANITY_DATASET ?? "production";
@@ -70,6 +74,7 @@ export default defineConfig({
         previewMode: { enable: "/api/preview", disable: "/api/preview/disable" },
       },
     }),
+    handleiding({ inhoud: [site, algemeen] }),
     visionTool(),
   ],
   schema: {
